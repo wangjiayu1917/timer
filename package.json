@@ -10,7 +10,7 @@
     "react-helmet": "^5.2.1",
     "react-input-autosize": "^2.2.2",
     "react-redux": "^7.1.1",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "react-sortable": "^2.0.0",
     "react-sound": "^1.2.0",
     "reactstrap": "^8.0.1",
